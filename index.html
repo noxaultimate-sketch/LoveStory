@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Ayu 17th</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ================= ROOT ================= */
+:root{
+    --pink1:#ff0066;
+    --pink2:#ff3399;
+    --pink3:#ff66cc;
+    --gold:#ffd700;
+}
+
+/* ================= BODY ================= */
+body{
+    margin:0;
+    min-height:100vh;
+    background:radial-gradient(circle at top,#1a0b1f,#0b0512);
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    color:white;
+}
+
+/* ================= MAIN CARD ================= */
+.main-card{
+    max-width:1100px;
+    margin:50px auto;
+    padding:40px;
+    border-radius:40px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(30px);
+    box-shadow:0 0 80px var(--pink1);
+    position: relative;
+    z-index: 1;
+}
+
+/* ================= HEADER ================= */
+.header{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.header h1{
+    font-family:'Dancing Script',cursive;
+    font-size:5rem;
+    background:linear-gradient(90deg,#ffd700,#ff66cc,#00ffff,#ffd700);
+    background-size:400%;
+    -webkit-background-clip:text;
+    color:transparent;
+    animation:rainbowText 6s linear infinite;
+}
+
+@keyframes rainbowText{
+    0%{background-position:0%;}
+    100%{background-position:400%;}
+}
+
+.header h2{
+    font-size:3rem;
+    margin-top:10px;
+    color: #ff66cc;
+}
+
+/* ================= PHOTO SECTION ================= */
+.photo-container {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.photo-frame{
+    width:350px;
+    height:450px;
+    border-radius:25px;
+    overflow:hidden;
+    position: relative;
+    box-shadow:0 0 40px rgba(255,102,204,0.7);
+    border: 3px solid rgba(255,255,255,0.1);
+}
+
+.photo-frame img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.photo-frame:hover img {
+    transform: scale(1.03);
+}
+
+.photo-frame::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, 
+        rgba(255,0,102,0.1) 0%,
+        rgba(255,51,153,0.1) 25%,
+        rgba(102,0,204,0.1) 50%,
+        rgba(0,204,255,0.1) 75%,
+        rgba(255,0,102,0.1) 100%);
+    z-index: 1;
+    pointer-events: none;
+    border-radius: 25px;
+}
+
+/* ================= LOVE RAIN ================= */
+.heart{
+    position:fixed;
+    top:-50px;
+    font-size:24px;
+    animation:fall linear infinite;
+    pointer-events:none;
+    z-index: 0;
+    text-shadow: 0 0 10px currentColor;
+}
+
+@keyframes fall{
+    to{
+        transform:translateY(110vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* ================= FOOTER ================= */
+.footer{
+    margin-top:40px;
+    text-align:center;
+    font-size:1.8rem;
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+}
+
+.heart-icon {
+    color: #ff66cc;
+    margin: 0 10px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+/* ================= QUOTE ================= */
+.birthday-quote {
+    text-align: center;
+    font-style: italic;
+    font-size: 1.4rem;
+    margin: 30px 0;
+    padding: 20px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+    border-left: 4px solid #ff66cc;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .main-card {
+        margin: 20px;
+        padding: 20px;
+    }
+    
+    .header h1 {
+        font-size: 3.5rem;
+    }
+    
+    .header h2 {
+        font-size: 2rem;
+    }
+    
+    .photo-frame {
+        width: 300px;
+        height: 400px;
+    }
+}
+
+/* ================= RESPONSIVE BREAKPOINTS ================= */
+/* Mobile Devices (Portrait) - 320px to 480px */
+@media screen and (max-width: 480px) and (orientation: portrait) {
+    .main-card {
+        margin: 15px;
+        padding: 20px;
+        border-radius: 25px;
+    }
+    
+    .header h1 {
+        font-size: 2.8rem;
+        line-height: 1.2;
+    }
+    
+    .header h2 {
+        font-size: 1.8rem;
+    }
+    
+    .photo-frame {
+        width: 280px;
+        height: 370px;
+    }
+    
+    .birthday-quote {
+        font-size: 1.1rem;
+        padding: 15px;
+        margin: 20px 0;
+    }
+    
+    .footer {
+        font-size: 1.4rem;
+        padding: 15px;
+    }
+    
+    .heart {
+        font-size: 18px !important;
+    }
+}
+
+/* Mobile Devices (Landscape) - 480px to 667px */
+@media screen and (max-width: 667px) and (orientation: landscape) {
+    .main-card {
+        margin: 10px;
+        padding: 15px;
+        max-width: 95vw;
+    }
+    
+    .header h1 {
+        font-size: 2.5rem;
+        margin-bottom: 5px;
+    }
+    
+    .header h2 {
+        font-size: 1.5rem;
+        margin-top: 0;
+    }
+    
+    .photo-container {
+        margin: 20px 0;
+    }
+    
+    .photo-frame {
+        width: 250px;
+        height: 330px;
+    }
+    
+    .birthday-quote {
+        font-size: 1rem;
+        padding: 10px;
+        margin: 15px 0;
+    }
+    
+    .footer {
+        font-size: 1.2rem;
+        padding: 10px;
+        margin-top: 20px;
+    }
+}
+
+/* Tablet Devices (Portrait) - 768px to 1024px */
+@media screen and (min-width: 768px) and (max-width: 1024px) and (orientation: portrait) {
+    .main-card {
+        margin: 30px auto;
+        padding: 30px;
+        max-width: 90%;
+    }
+    
+    .header h1 {
+        font-size: 4rem;
+    }
+    
+    .header h2 {
+        font-size: 2.5rem;
+    }
+    
+    .photo-frame {
+        width: 320px;
+        height: 420px;
+    }
+    
+    .birthday-quote {
+        font-size: 1.3rem;
+        padding: 18px;
+    }
+}
+
+/* Tablet Devices (Landscape) - 1024px to 1366px */
+@media screen and (min-width: 1024px) and (max-width: 1366px) and (orientation: landscape) {
+    .main-card {
+        max-width: 900px;
+        margin: 30px auto;
+    }
+    
+    .header h1 {
+        font-size: 4.5rem;
+    }
+    
+    .photo-frame {
+        width: 300px;
+        height: 400px;
+    }
+}
+
+/* ================= SAFE AREA INSETS (Untuk Notch Devices) ================= */
+@supports (padding: max(0px)) {
+    .main-card {
+        padding-left: max(20px, env(safe-area-inset-left));
+        padding-right: max(20px, env(safe-area-inset-right));
+        padding-top: max(20px, env(safe-area-inset-top));
+        padding-bottom: max(20px, env(safe-area-inset-bottom));
+    }
+    
+    body {
+        padding-top: env(safe-area-inset-top);
+        padding-bottom: env(safe-area-inset-bottom);
+        padding-left: env(safe-area-inset-left);
+        padding-right: env(safe-area-inset-right);
+    }
+}
+
+/* ================= FLEXIBLE LAYOUT UNTUK SEMUA DEVICE ================= */
+.main-card {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: min(1100px, 90vw);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.photo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.photo-frame {
+    max-width: min(350px, 90vw);
+    max-height: min(450px, 80vh);
+    aspect-ratio: 7/9;
+}
+
+/* ================= TYPOGRAPHY RESPONSIVE ================= */
+.header h1 {
+    font-size: clamp(2.8rem, 5vw, 5rem);
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+.header h2 {
+    font-size: clamp(1.8rem, 3vw, 3rem);
+}
+
+.birthday-quote {
+    font-size: clamp(1rem, 1.4vw, 1.4rem);
+    line-height: 1.5;
+}
+
+.footer {
+    font-size: clamp(1.2rem, 1.8vw, 1.8rem);
+}
+
+/* ================= TOUCH-FRIENDLY ELEMENTS ================= */
+.photo-frame {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+@media (hover: none) and (pointer: coarse) {
+    .photo-frame:hover img {
+        transform: none;
+    }
+    
+    .photo-frame:active {
+        transform: scale(0.98);
+        transition: transform 0.1s;
+    }
+}
+
+/* ================= HIGH DPI/ RETINA DISPLAY SUPPORT ================= */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .photo-frame {
+        border-width: 2px;
+    }
+    
+    .header h1, .header h2 {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+}
+
+/* ================= ORIENTATION-SPECIFIC ADJUSTMENTS ================= */
+@media (orientation: portrait) {
+    .main-card {
+        padding: 30px 20px;
+    }
+    
+    .photo-frame {
+        margin: 20px auto;
+    }
+    
+    .birthday-quote {
+        margin: 25px 0;
+    }
+}
+
+@media (orientation: landscape) and (max-height: 600px) {
+    .main-card {
+        padding: 15px;
+        margin: 10px auto;
+    }
+    
+    .header {
+        margin-bottom: 20px;
+    }
+    
+    .header h1 {
+        font-size: 3rem;
+    }
+    
+    .header h2 {
+        font-size: 2rem;
+    }
+    
+    .photo-frame {
+        width: 220px;
+        height: 290px;
+    }
+    
+    .birthday-quote {
+        font-size: 1rem;
+        margin: 15px 0;
+        padding: 10px;
+    }
+    
+    .footer {
+        margin-top: 20px;
+        font-size: 1.2rem;
+    }
+}
+
+/* ================= FALLBACK UNTUK BROWSER TUA ================= */
+@supports not (aspect-ratio: 7/9) {
+    .photo-frame {
+        height: 450px;
+    }
+    
+    @media (max-width: 768px) {
+        .photo-frame {
+            height: 350px;
+        }
+    }
+}
+
+/* ================= PRINT STYLES ================= */
+@media print {
+    body {
+        background: white !important;
+        color: black !important;
+    }
+    
+    .main-card {
+        box-shadow: none !important;
+        background: white !important;
+        color: black !important;
+    }
+    
+    .heart {
+        display: none !important;
+    }
+    
+    .photo-frame {
+        box-shadow: none !important;
+        border: 1px solid #ccc !important;
+    }
+}
+
+/* ================= PREVENT TEXT OVERFLOW ================= */
+.header, .birthday-quote, .footer {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    hyphens: auto;
+}
+
+/* ================= OPTIMASI PERFORMANCE MOBILE ================= */
+@media (max-width: 768px) {
+    .heart {
+        animation-duration: 3s !important;
+        animation-timing-function: linear !important;
+    }
+    
+    .main-card {
+        will-change: transform;
+        backface-visibility: hidden;
+    }
+}
+
+/* ================= DARK MODE SUPPORT ================= */
+@media (prefers-color-scheme: dark) {
+    .main-card {
+        background: rgba(0, 0, 0, 0.7);
+    }
+    
+    .birthday-quote, .footer {
+        background: rgba(0, 0, 0, 0.5);
+    }
+}
+
+/* ================= REDUCED MOTION PREFERENCE ================= */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+    
+    .heart {
+        display: none !important;
+    }
+    
+    .header h1 {
+        animation: none !important;
+        background: linear-gradient(90deg,#ffd700,#ff66cc,#00ffff,#ffd700) !important;
+        -webkit-background-clip: text !important;
+        background-clip: text !important;
+    }
+}
+
+/* ================= SCROLLBAR ================= */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(255,255,255,0.1);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, #ff0066, #ff66cc);
+    border-radius: 5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="main-card">
+    <div class="header">
+        <h1>Happy Sweet Seventeen</h1>
+        <h2>Ayu • 17th ✨</h2>
+    </div>
+
+    <div class="birthday-quote">
+        "Semoga di usia 17 tahun ini, setiap langkahmu dipenuhi kebahagiaan, 
+        setiap mimpi semakin dekat dengan kenyataan, dan setiap harimu 
+        lebih indah dari sebelumnya. Happy Birthday!"
+    </div>
+
+    <div class="photo-container">
+        <div class="photo-frame">
+            <img src="WhatsApp Image 2026-01-30 at 07.58.42 (1).jpeg" alt="Ayu Birthday Photo">
+        </div>
+    </div>
+
+    <div class="footer">
+        <span class="heart-icon">💖</span>
+        Made With All My Love
+        <span class="heart-icon">💖</span>
+    </div>
+</div>
+
+<script>
+/* ================= LOVE EMOJI RAIN ================= */
+const hearts = ["❤️", "💖", "💗", "💓", "💞", "💕", "💘", "💝", "✨", "🌟", "🎀", "🎉"];
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    
+    // Pilih random emoji dari array hearts
+    const randomEmoji = hearts[Math.floor(Math.random() * hearts.length)];
+    heart.innerText = randomEmoji;
+    
+    // Random position horizontal
+    heart.style.left = Math.random() * 100 + "vw";
+    
+    // Random size
+    heart.style.fontSize = (20 + Math.random() * 30) + "px";
+    
+    // Random animation duration
+    heart.style.animationDuration = (4 + Math.random() * 6) + "s";
+    
+    // Random warna untuk hati (hanya hati yang warna-warni)
+    const hue = Math.random() * 360;
+    heart.style.color = `hsl(${hue}, 100%, 65%)`;
+    heart.style.textShadow = `0 0 15px hsl(${hue}, 100%, 70%), 0 0 30px hsl(${hue}, 100%, 50%)`;
+    
+    // Random opacity
+    heart.style.opacity = 0.7 + Math.random() * 0.3;
+    
+    // Tambahkan ke body
+    document.body.appendChild(heart);
+    
+    // Hapus elemen setelah animasi selesai
+    setTimeout(() => {
+        if (heart.parentElement) {
+            heart.remove();
+        }
+    }, 10000);
+}
+
+// Buat hati setiap 200ms
+setInterval(createHeart, 200);
+
+// Buat beberapa hati saat halaman dimuat
+window.onload = function() {
+    for (let i = 0; i < 20; i++) {
+        setTimeout(createHeart, i * 100);
+    }
+    
+    // Tambahkan efek musik birthday (opsional)
+    const birthdayAudio = new Audio('https://assets.mixkit.co/music/preview/mixkit-happy-birthday-to-you-443.mp3');
+    birthdayAudio.volume = 0.3;
+    
+    // Autoplay dengan interaksi user
+    document.addEventListener('click', function playAudioOnce() {
+        birthdayAudio.play().catch(e => console.log("Autoplay prevented"));
+        document.removeEventListener('click', playAudioOnce);
+    });
+};
+
+// Efek hover pada foto
+document.querySelector('.photo-frame').addEventListener('mouseenter', function() {
+    this.style.boxShadow = '0 0 60px rgba(255,102,204,0.9), 0 0 100px rgba(255,0,102,0.5)';
+});
+
+document.querySelector('.photo-frame').addEventListener('mouseleave', function() {
+    this.style.boxShadow = '0 0 40px rgba(255,102,204,0.7)';
+});
+
+// Efek konfetti saat klik
+document.addEventListener('click', function(e) {
+    if (Math.random() > 0.7) { // 30% chance saat klik
+        for(let i = 0; i < 5; i++) {
+            setTimeout(() => createHeart(), i * 100);
+        }
+    }
+});
+</script>
+
+</body>
+</html>
